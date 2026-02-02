@@ -1,0 +1,5 @@
+result/
+obj/
+sop
+analyzer.py
+checker.py
