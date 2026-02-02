@@ -73,12 +73,6 @@ The program requires two arguments: the input specification file and the output 
 * `<spec_file>`: The input file defining bit-width, on-set, and dc-set.
 * `<out_sop_file>`: The destination file for the generated SOP.
 
-### Validation
-To verify the correctness of the generated SOP, use the provided Python checker:
-```bash
-    python3 checker.py <spec_file> <out_sop_file>
-```
-
 ---
 
 ## 📂 File Formats Example
